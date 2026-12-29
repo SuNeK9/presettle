@@ -59,6 +59,7 @@ On Windows, run the shell scripts in Git Bash.
 ## Reporting a security issue
 Please do not open a public issue for a vulnerability. Use GitHub's
 [private vulnerability reporting](https://github.com/fonaziero/presettle/security/advisories/new) instead.
+See the [security policy](SECURITY.md) for supported versions and what to expect after reporting.
 
 ## License
 By contributing, you agree that your contributions are licensed under the
