@@ -96,6 +96,24 @@ describe('History', () => {
     expect(pager().next.disabled).toBe(true);
   });
 
+  it('returns to the previous page from the last page', () => {
+    const list = vi.fn().mockReturnValue(of(pageOf(45, 2)));
+    const { fixture, text, pager } = render(list);
+
+    expect(text()).toContain('Page 3 of 3');
+    expect(pager().previous.disabled).toBe(false);
+    expect(pager().next.disabled).toBe(true);
+
+    list.mockReturnValue(of(pageOf(45, 1)));
+    pager().previous.click();
+    fixture.detectChanges();
+
+    expect(list).toHaveBeenLastCalledWith({ q: '', status: undefined, page: 1, size: 20 });
+    expect(text()).toContain('Page 2 of 3');
+    expect(pager().previous.disabled).toBe(false);
+    expect(pager().next.disabled).toBe(false);
+  });
+
   it('says so when the history cannot be loaded', () => {
     const list = vi.fn().mockReturnValue(throwError(() => new Error('down')));
     const { text } = render(list);
