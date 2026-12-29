@@ -8,6 +8,10 @@ place to start.
 ## Before you start
 - **Open an issue first** for anything bigger than a small fix, so we can agree on the approach before
   you spend time on it. Check the [v1 scope](docs/SCOPE.md): some features are deliberately out of scope.
+- **Ask before you start.** Comment on the issue to say you'd like to work on it, and wait until a
+  maintainer assigns it to you before opening a pull request. Pull requests for issues assigned to someone
+  else, or not assigned yet, may be closed. Please take one `good first issue` at a time, so others get a
+  chance too.
 - **Architecture decisions are recorded in [docs/adr](docs/adr/).** A change that goes against an
   accepted ADR needs a new ADR first, proposed in the issue or the pull request. The
   [architecture overview](docs/architecture.md) shows how the parts fit together.
